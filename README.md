@@ -96,3 +96,5 @@ npm run dev
 - `frontend/src/app`: Next.js Pages (App Router)
 - `frontend/src/components`: Reusable UI Components
 - `frontend/src/context`: Global State (Auth)
+
+////// ------------- VIJAY ----------------/////////
